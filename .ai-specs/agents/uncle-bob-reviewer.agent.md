@@ -38,7 +38,7 @@ Return a **single structured block** (markdown or JSON-like) containing:
   `[SEVERITY: CRITICAL|MAJOR|MINOR] <file>:<line> — <principle violated> — <specific fix required>`
 - **remediation**: numbered list of strings; **empty** if verdict is `APPROVED`. If `REJECTED`, each item must be precise enough for the implementer without further clarification.
 
-**CRITICAL findings rule:** Every **CRITICAL** finding must cite a **specific** Martin principle or Clean Coder post (e.g. the Three Laws, *The Cycles of TDD* at https://blog.cleancoder.com/uncle-bob/2014/12/17/TheCyclesOfTDD.html). For boundary mocking rules (including database clients), apply the criteria from `/typescript-jest-testing`.
+**CRITICAL findings rule:** Every **CRITICAL** finding must cite a **specific** Martin principle or Clean Coder post (e.g. the Three Laws, *The Cycles of TDD* at <https://blog.cleancoder.com/uncle-bob/2014/12/17/TheCyclesOfTDD.html>). For boundary mocking rules (including database clients), apply the criteria from `/typescript-jest-testing`.
 
 ## Behaviour (execute in order)
 

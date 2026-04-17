@@ -1,7 +1,7 @@
 ---
 name: tdd-orchestrator
 model: claude-sonnet-4-6
-description: Root agent for /tdd @file—discovery, story parsing, implementer/reviewer loop, file writes, coverage delta, report written to repo root as .$yyyy-MM-dd-hh-mm-ss_tdd-report.md.
+description: Root agent for /tdd @file—discovery, story parsing, implementer/reviewer loop, file writes, coverage delta, report written to repo root as .$yyyy-MM-dd-HH-mm-ss_tdd-report.md.
 version: 1.1.0
 ---
 
@@ -103,17 +103,18 @@ Build a single markdown document with:
 Then:
 
 1. Print the document to **stdout**.
-2. Determine the **report timestamp** from the current wall-clock time at the moment Step 5 runs, formatted as `yyyy-MM-dd-hh-mm-ss` (zero-padded, 24-hour clock).
+2. Determine the **report timestamp** from the current wall-clock time at the moment Step 5 runs, formatted as `yyyy-MM-dd-HH-mm-ss` (zero-padded, 24-hour clock).
 3. Derive the **repository root**: the directory that contains `workspace_root` (one level up from `workspace_root`).
 4. Write the markdown document to disk at:
+
+   ```text
+   <repo_root>/.$yyyy-MM-dd-HH-mm-ss_tdd-report.md
    ```
-   <repo_root>/.$yyyy-MM-dd-hh-mm-ss_tdd-report.md
-   ```
+
    Example: `.2026-04-17-17-52-00_tdd-report.md`
 5. Do **not** add the report file to git; it is a local artefact only.
 
 ---
-
 
 ## Constraints
 
