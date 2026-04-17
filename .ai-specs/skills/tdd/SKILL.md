@@ -25,14 +25,15 @@ Invoke the `tdd-orchestrator` agent with the user-stories file the user referenc
    - If the user specifies a different sub-package, use that path instead.
 
 3. Spawn the **tdd-orchestrator** agent via the `Agent` tool with:
-   ```
+
+   ```yaml
    subagent_type: tdd-orchestrator
    prompt: (self-contained brief — see template below)
    ```
 
 ### Agent prompt template
 
-```
+```text
 Run the TDD orchestrator.
 
 - user_stories_file: <resolved absolute or workspace-relative path>

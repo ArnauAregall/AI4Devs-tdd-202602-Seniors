@@ -34,5 +34,5 @@ Each finding must use this single-line format:
 
 ## References
 
-- Robert C. Martin, *The Cycles of TDD*: https://blog.cleancoder.com/uncle-bob/2014/12/17/TheCyclesOfTDD.html
+- Robert C. Martin, *The Cycles of TDD*: <https://blog.cleancoder.com/uncle-bob/2014/12/17/TheCyclesOfTDD.html>
 - Related Clean Coder posts on red/green/refactor and test-first discipline.

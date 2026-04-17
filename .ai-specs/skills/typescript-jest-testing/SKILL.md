@@ -99,7 +99,7 @@ import { mockDeep, mockReset, DeepMockProxy } from 'jest-mock-extended';
 import { CandidateRepository } from './CandidateRepository';
 
 jest.mock('@prisma/client', () => ({
-  __esModule: true,
+  ...jest.requireActual('@prisma/client'),
   PrismaClient: jest.fn(),
 }));
 
